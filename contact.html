@@ -1,0 +1,59 @@
+<link rel="stylesheet" href="css/style.css">
+<body>
+<header>
+        <div class="logo">
+            <img src="images/icone_poussin.png" alt="Logo de l'élevage de poules naines">
+            <h1>Le Monde des Poules Naines</h1>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="poule_soie.html">Poule Soie</a></li>
+                <li><a href="pekin.html">Pékin</a></li>
+                <li><a href="sebright.html">Sebright</a></li>
+                <li><a href="padoue.html">Padoue</a></li>
+                <li><a href="sabelpoot.html">Sabelpoot</a></li>
+                <li><a href="contact.html" class="active">Formulaire de contact</a></li>
+            </ul>
+        </nav>
+    </header>      
+      <section class="section-formulaire">
+            <h2>Formulaire de Contact</h2>
+            
+            <form action="#" method="POST" class="contact-form">
+                
+                <div>
+                    <label for="nom">Nom / Prénom :</label>
+                    <input type="text" id="nom" name="nom" required placeholder="Ex: Jean Dupont">
+                </div>
+                
+                <div>
+                    <label for="email">Adresse E-mail :</label>
+                    <input type="email" id="email" name="email" required placeholder="exemple@domaine.com">
+                </div>
+                
+                <div>
+                    <label for="message">Votre Message / Question :</label>
+                    <textarea id="message" name="message" rows="5" required placeholder="Je suis intéressé par la race Sabelpoot et souhaite en savoir plus..."></textarea>
+                </div>
+                
+                <div>
+                    <label for="race_interesse">Race de poule qui vous intéresse :</label>
+                    <select id="race_interesse" name="race_interesse">
+                        <option value="">-- Choisir une race --</option>
+                        <option value="soie">Poule Soie</option>
+                        <option value="pekin">Pékin</option>
+                        <option value="sebright">Sebright</option>
+                        <option value="padoue">Padoue</option>
+                        <option value="sabelpoot">Sabelpoot</option>
+                    </select>
+                </div>
+                
+                <div>
+                    <button type="submit">Envoyer mon message</button>
+                </div>
+            </form>
+            
+        </section>
+</body>
